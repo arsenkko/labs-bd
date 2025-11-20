@@ -1,0 +1,10 @@
+flask:
+  DEBUG: true
+  SECRET_KEY: "change_me"
+
+mysql:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "Voloshyn787!"
+  database: "my_project"
